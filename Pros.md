@@ -2,7 +2,8 @@
 
 | Pros | Contras | 
 |--------|---------|
-| Pros | Contras | 
+| * Se obtuvo mayor cobertura de pruebas| * El tiempo de ejecución fue bastante lenta  |
+| * Es bastante fácil de parametrizar los aspectos que se quieren probar como los browsers, los valores de entrada y los niveles | Contras |  
 
 ## Pros/Contas Cypress-Monkey
 
