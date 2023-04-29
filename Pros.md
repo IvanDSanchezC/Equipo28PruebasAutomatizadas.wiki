@@ -1,4 +1,4 @@
-## Pros/Contas Ripper
+## Pros/Contras Ripper
 
 | Pros | Contras | 
 |--------|---------|
@@ -7,7 +7,7 @@
 | * Genera un reporte visual detallado indicando con imágenes las evidencias y los errores de código | * Toma más tiempo debido a que se debe tener un conocimiento previo de la aplicación a probar |  
 | * El reporte se puede desplegar en un servidor local para tener mejor visualización | * Fue complejo encontrar una versión compatible entre el Ripper y la aplicación que se probo.|  
 
-## Pros/Contas Cypress-Monkey
+## Pros/Contras Cypress-Monkey
 
 | Pros | Contras | 
 |--------|---------|
