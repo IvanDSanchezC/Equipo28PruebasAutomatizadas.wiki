@@ -1,4 +1,3 @@
-## Pros/Contras
 
 ## Ripper
  
