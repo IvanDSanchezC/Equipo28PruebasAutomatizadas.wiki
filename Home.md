@@ -2,6 +2,6 @@
 
 ## Semana 4
 
-### [Pros/Contras](Pros/Contras)
+### [Pros/Contras](https://github.com/IvanDSanchezC/Equipo28PruebasAutomatizadas/wiki/Pros-Contras)
 
 
