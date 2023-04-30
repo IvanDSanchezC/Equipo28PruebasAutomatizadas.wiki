@@ -1,4 +1,6 @@
-## Pros/Contras Ripper
+## Pros/Contras
+
+## Ripper
  
 | Pros | Contras | 
 |--------|---------|
